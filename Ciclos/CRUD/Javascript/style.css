@@ -1,0 +1,32 @@
+.correcto{
+    color: green;
+    background-color: antiquewhite;
+    text-align: center;
+    padding: 20px;
+    font-size: 28px;
+    text-transform: uppercase;
+    text-shadow: 2px 1px  rgb(154, 154, 154);
+    font-weight: bold;
+}
+
+.peligro{
+    color: orange;
+    background-color: antiquewhite;
+    text-align: center;
+    padding: 20px;
+    font-size: 28px;
+    text-transform: uppercase;
+    text-shadow: 2px 1px  rgb(154, 154, 154);
+    font-weight: bold;
+}
+
+.error{
+    color: red;
+    background-color: antiquewhite;
+    text-align: center;
+    padding: 20px;
+    font-size: 28px;
+    text-transform: uppercase;
+    text-shadow: 2px 1px  rgb(154, 154, 154);
+    font-weight: bold;
+}

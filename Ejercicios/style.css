@@ -1,0 +1,24 @@
+
+body{
+    color: blueviolet;
+    background-color: aliceblue;
+    text-align: center;
+    text-transform: uppercase;
+}
+#btnRegistrar{
+    padding-bottom: 15px;
+}
+
+
+input.error { 
+    border: 2px solid red;
+ }
+input.valid { 
+    border: 2px solid green; 
+}
+p {
+     color: red; font-size: 0.9em; margin: 0;
+ }
+.success-msg {
+     color: green; font-weight: bold; 
+    }

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Registro de Usuarios</title>
+</head>
+<body>
+  <form id="form">
+    <h1>Login</h1>
+
+    <label>Nombre:</label>
+    <input type="text" id="name"><br><br>
+    <p id="nom"></p>
+  
+    <label>Correo:</label>
+    <input type="email" id="correo"><br><br>
+    <p id="cor"></p>
+
+    <label>Teléfono:</label>
+    <input type="tel" id="telefono"><br><br>
+    <p id="tel"></p>
+
+    <label>Contraseña:</label>
+    <input type="password" id="pass"><br><br>
+    <p id="pas"></p>
+
+    <button type="submit" id="btnRegistrar">Ingresar</button>
+  </form>
+
+  <h2>Usuarios Registrados:</h2>   
+  <ul id="listaUsuarios"></ul>    <!--Aca  en donde se almacena todo usuario ingresado-->
+  <div id="mensaje" class="success-msg"></div>
+
+  <!-- Script al final del body -->
+  <script src="ej1.js"></script>
+</body>
+</html>
